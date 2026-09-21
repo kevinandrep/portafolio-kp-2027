@@ -1,0 +1,70 @@
+[
+  {
+    "id": "corporacion-cyber",
+    "title": "Sitio Web Institucional",
+    "subtitle": "Corporación Cyber",
+    "description": "Migración completa de WordPress a React. Arquitectura basada en componentes reutilizables que redujo tiempos de carga y mejoró la escalabilidad. Entregado en producción con 0 incidencias críticas.",
+    "longDescription": "Optimicé el rendimiento del sitio web institucional mediante la migración de WordPress a React. La nueva arquitectura basada en componentes permitió reducir los tiempos de desarrollo de nuevas secciones en un 30%. Producto entregado a cliente real dentro del plazo acordado.",
+    "technologies": ["React", "JavaScript", "CSS3", "HTML5", "Git"],
+    "category": "Frontend",
+    "year": "2023 - 2024",
+    "role": "Freelance Developer",
+    "highlights": [
+      "Migración completa WordPress → React",
+      "Componentes reutilizables (-30% tiempo desarrollo)",
+      "0 incidencias post-lanzamiento"
+    ],
+    "color": "#6c3ce6"
+  },
+  {
+    "id": "cetpro-concepcion",
+    "title": "Sitio Web Institucional",
+    "subtitle": "CETPRO Concepción",
+    "description": "Interfaz responsiva construida con HTML5, CSS3 y React. Integración de formulario de contacto y sección de noticias dinámicas. 100% de breakpoints cubiertos.",
+    "longDescription": "Construí interfaz responsiva adaptada a dispositivos móviles, cubriendo el 100% de los breakpoints requeridos por el cliente. Integré formulario de contacto y sección de noticias dinámicas, incrementando la interacción de usuarios en la plataforma.",
+    "technologies": ["React", "HTML5", "CSS3", "JavaScript", "Responsive Design"],
+    "category": "Frontend",
+    "year": "2024",
+    "role": "Freelance Developer",
+    "highlights": [
+      "100% de breakpoints cubiertos",
+      "Formulario de contacto integrado",
+      "Ciclos de revisión reducidos a 2 iteraciones"
+    ],
+    "color": "#00e5ff"
+  },
+  {
+    "id": "aifra",
+    "title": "AIFRA — Realidad Aumentada",
+    "subtitle": "COMPESA",
+    "description": "Aplicativo móvil con realidad aumentada desarrollado en Unity3D. Ganador del concurso INNOVATE PERÚ. Lideré el ciclo completo de desarrollo.",
+    "longDescription": "Desarrollé aplicativo móvil con realidad aumentada en Unity3D (proyecto AIFRA), ganador del concurso INNOVATE PERÚ. Lideré ciclo completo de desarrollo: análisis, diseño, programación y despliegue.",
+    "technologies": ["Unity3D", "C#", "Android", "Realidad Aumentada"],
+    "category": "Mobile / AR",
+    "year": "2016 - 2017",
+    "role": "Jefe de Desarrollo",
+    "highlights": [
+      "Ganador de INNOVATE PERÚ",
+      "Realidad aumentada con Unity3D",
+      "Ciclo completo de desarrollo liderado"
+    ],
+    "color": "#ff6b35"
+  },
+  {
+    "id": "portafolio-personal",
+    "title": "Portafolio Personal",
+    "subtitle": "Proyecto Propio",
+    "description": "Sitio web personal construido con Next.js, TypeScript y GSAP ScrollTrigger. Animaciones fluidas basadas en scroll, tema dual light/dark, y diseño premium responsive.",
+    "longDescription": "Portafolio personal diseñado y desarrollado desde cero con Next.js 14 (App Router), TypeScript, GSAP ScrollTrigger para animaciones basadas en scroll, Lenis para smooth scrolling, y sistema de temas light/dark.",
+    "technologies": ["Next.js", "TypeScript", "GSAP", "CSS Modules", "Lenis"],
+    "category": "Frontend",
+    "year": "2025",
+    "role": "Desarrollador",
+    "highlights": [
+      "Animaciones GSAP ScrollTrigger",
+      "Tema light/dark con CSS Variables",
+      "SEO optimizado con Next.js"
+    ],
+    "color": "#a855f7"
+  }
+]

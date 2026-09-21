@@ -1,0 +1,68 @@
+{
+  "education": [
+    {
+      "id": "master-frontend",
+      "title": "Master FrontEnd",
+      "institution": "LEMONCODE",
+      "location": "España",
+      "period": "2025 - 2026",
+      "type": "master"
+    },
+    {
+      "id": "redes-computadoras",
+      "title": "Redes y Operación de Computadoras",
+      "institution": "CETPRO Chupaca",
+      "location": "Perú",
+      "period": "2020",
+      "type": "technical"
+    },
+    {
+      "id": "ingenieria-sistemas",
+      "title": "Ingeniería de Sistemas e Informática",
+      "institution": "Universidad Continental",
+      "location": "Perú",
+      "period": "2010 - 2015",
+      "type": "degree"
+    },
+    {
+      "id": "soporte-tecnico",
+      "title": "Soporte Técnico, Sistemas Operativos y Redes",
+      "institution": "SENATI",
+      "location": "Perú",
+      "period": "2008 - 2009",
+      "type": "technical"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "python-essentials",
+      "title": "Python Essentials",
+      "institution": "Python Institute",
+      "year": "2021"
+    },
+    {
+      "id": "cybersecurity",
+      "title": "Cybersecurity Essentials",
+      "institution": "Cisco Networking Academy",
+      "year": "2021"
+    },
+    {
+      "id": "entrepreneurship",
+      "title": "Entrepreneurship",
+      "institution": "Cisco Networking Academy",
+      "year": "2021"
+    },
+    {
+      "id": "diseno-web",
+      "title": "Diseño de Páginas Web",
+      "institution": "CETPRO Chupaca",
+      "year": "2021"
+    },
+    {
+      "id": "desarrollo-software",
+      "title": "Desarrollo de Software",
+      "institution": "CETPRO Chupaca",
+      "year": "2021"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "freelance-frontend",
+    "title": "Desarrollador Frontend Freelance",
+    "company": "Freelance",
+    "period": "2023 – 2024",
+    "description": "Desarrollo de sitios web institucionales para clientes del sector educativo, con enfoque en rendimiento y diseño responsive.",
+    "achievements": [
+      "Migración WordPress → React para Corporación Cyber",
+      "Interfaz responsiva para CETPRO Concepción",
+      "Componentes reutilizables (-30% tiempo desarrollo)",
+      "0 incidencias críticas post-lanzamiento"
+    ],
+    "technologies": ["React", "JavaScript", "HTML5", "CSS3", "Git"]
+  },
+  {
+    "id": "coordinador-innovacion",
+    "title": "Coordinador de Innovación y Soporte Tecnológico",
+    "company": "Institución Educativa",
+    "period": "2019 – 2020",
+    "description": "Implementación de planes de digitalización y administración de infraestructura tecnológica.",
+    "achievements": [
+      "Planes de digitalización (-25% tiempo gestión administrativa)",
+      "Administración de infraestructura tecnológica",
+      "Capacitación del personal en herramientas digitales"
+    ],
+    "technologies": ["Google Workspace", "Moodle", "WordPress"]
+  },
+  {
+    "id": "coordinador-ti",
+    "title": "Coordinador de TI",
+    "company": "Corporación Cyber",
+    "period": "2017 – 2019",
+    "description": "Asesoría técnica y capacitación en tecnologías educativas para instituciones.",
+    "achievements": [
+      "Asesoría técnica a +3 instituciones",
+      "Capacitación en tecnologías educativas",
+      "Optimización de procesos con herramientas de gestión digital"
+    ],
+    "technologies": ["WordPress", "Google Workspace", "Moodle"]
+  },
+  {
+    "id": "jefe-desarrollo",
+    "title": "Jefe de Desarrollo",
+    "company": "COMPESA",
+    "period": "2016 – 2017",
+    "description": "Liderazgo del desarrollo del aplicativo móvil AIFRA con realidad aumentada en Unity3D.",
+    "achievements": [
+      "Proyecto AIFRA — ganador INNOVATE PERÚ",
+      "Desarrollo con realidad aumentada en Unity3D",
+      "Ciclo completo: análisis, diseño, programación y despliegue"
+    ],
+    "technologies": ["Unity3D", "C#", "Android", "Java"]
+  }
+]
