@@ -1,0 +1,38 @@
+.hero { padding-top: clamp(3.5rem, 7vw, 6rem); overflow: clip; }
+.grid { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 3rem; padding-bottom: 5rem; }
+.intro { display: flex; align-items: center; gap: .65rem; color: var(--ink-muted); font-size: .85rem; margin-bottom: 1.7rem; }
+.dot { width: 7px; height: 7px; background: var(--teal); border-radius: 50%; }
+.copy h1 { font-size: clamp(2.9rem, 5.1vw, 4.7rem); line-height: 1.05; letter-spacing: -.065em; font-weight: 500; }
+.description { margin-top: 1.8rem; max-width: 490px; color: var(--ink-muted); font-size: .98rem; line-height: 1.9; }
+.ctas { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.location { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; font-size: .7rem; color: var(--ink-muted); margin-top: 2rem; }
+.location svg { width: 15px; height: 15px; }
+.location > span { margin-left: .55rem; padding-left: .75rem; border-left: 1px solid var(--border); }
+.visual { min-width: 0; }
+.canvas { position: relative; min-height: 445px; background: #dfe9f9; border-radius: 18px 70px 18px 18px; padding: 2.3rem 1.6rem; color: #152d46; background-image: radial-gradient(#b7c9e5 .7px, transparent .7px); background-size: 18px 18px; }
+.canvasLabel { font-size: .75rem; }
+.sheet { background: white; border-radius: 10px; box-shadow: 0 22px 44px #28467525; margin-top: 2.2rem; transform: rotate(-3deg); overflow: hidden; border: 1px solid #d0dcee; }
+.sheetHeader { display: flex; align-items: center; gap: .6rem; padding: 1rem .8rem; font-size: .65rem; border-bottom: 1px solid #e8edf5; font-weight: 600; }
+.sheetHeader small { display: block; color: #63738b; font-size: .5rem; font-weight: 400; }
+.sheetMark { width: 28px; height: 28px; background: #365fd6; color: white; border-radius: 7px; display: grid; place-items: center; font-size: .9rem; }
+.status { font-size: .45rem; margin-left: auto; color: #087d80; background: #e0f5ef; border-radius: 12px; padding: .25rem .4rem; }
+.sheetBody { display: grid; grid-template-columns: 95px 1fr; min-height: 215px; }
+.side { display: flex; flex-direction: column; gap: 1rem; padding: 1.3rem .5rem; font-size: .5rem; border-right: 1px solid #e8edf5; color: #63738b; }
+.sideActive { color: #365fd6; font-weight: 600; }
+.workspace { padding: 1.2rem; }
+.workspaceTitle { font-size: .65rem; font-weight: 600; }
+.lines { display: flex; gap: .5rem; margin: .8rem 0; }
+.lines i { height: 22px; background: #edf2fb; flex: 1; border-radius: 3px; }
+.chart { display: flex; align-items: flex-end; gap: .6rem; height: 92px; border-bottom: 1px solid #d6e0ed; padding-inline: .3rem; }
+.chart i { background: #8fa9ec; flex: 1; border-radius: 3px 3px 0 0; }
+.chart i:nth-child(2n) { background: #365fd6; }
+.caption { display: block; margin-top: .65rem; color: #63738b; font-size: .5rem; }
+.note { position: absolute; bottom: 46px; right: 12px; background: #152d46; color: white; padding: .8rem 1.15rem; border-radius: 9px; display: flex; align-items: center; gap: .8rem; font-size: .8rem; transform: rotate(4deg); box-shadow: 0 10px 24px #152d4620; }
+.note svg { color: #92dfd0; }
+.corner { position: absolute; bottom: 18px; left: 25px; font-size: .6rem; color: #526b8d; }
+.visualCaption { font-size: .65rem; text-align: right; color: var(--ink-muted); margin-top: .85rem; }
+.bottom { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--border); padding-block: 1.5rem; font-size: .75rem; color: var(--ink-muted); }
+.bottom a { color: var(--ink); display: inline-flex; gap: 2rem; }
+@media (max-width: 1000px) { .grid { gap: 2rem; } .canvas { min-height: 390px; padding-inline: 1rem; } .sheetBody { grid-template-columns: 75px 1fr; } .note { bottom: 30px; } }
+@media (max-width: 760px) { .grid { grid-template-columns: 1fr; gap: 3rem; padding-bottom: 2rem; } .copy h1 { font-size: clamp(2.8rem, 9vw, 4.2rem); } .description { max-width: 560px; } .visual { max-width: 540px; width: 100%; } .canvas { min-height: 410px; padding: 1.5rem; } .sheetBody { grid-template-columns: 95px 1fr; } .bottom { flex-direction: column; } }
+@media (max-width: 380px) { .location > span { margin: .3rem 0 0; padding: 0; border: 0; width: 100%; } .canvas { padding: 1rem; } .sheetBody { grid-template-columns: 70px 1fr; } .workspace { padding: .8rem; } }

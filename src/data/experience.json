@@ -1,17 +1,23 @@
 [
   {
     "id": "freelance-frontend",
-    "title": "Desarrollador Frontend Freelance",
-    "company": "Freelance",
-    "period": "2023 – 2024",
-    "description": "Desarrollo de sitios web institucionales para clientes del sector educativo, con enfoque en rendimiento y diseño responsive.",
+    "title": "Desarrollo web independiente",
+    "company": "Proyectos para el sector educativo",
+    "period": "2023 – 2026",
+    "description": "Más de 2 años de experiencia independiente: sitios institucionales y una aplicación de control y evaluación docente.",
     "achievements": [
-      "Migración WordPress → React para Corporación Cyber",
-      "Interfaz responsiva para CETPRO Concepción",
-      "Componentes reutilizables (-30% tiempo desarrollo)",
-      "0 incidencias críticas post-lanzamiento"
+      "2025 – 2026: digitalización de la evaluación docente con Node.js, PostgreSQL, Prisma y Supabase.",
+      "2023 – 2024: migración de WordPress a React para Corporación Cyber.",
+      "2024: sitio responsive con noticias y contacto para CETPRO Concepción."
     ],
-    "technologies": ["React", "JavaScript", "HTML5", "CSS3", "Git"]
+    "technologies": [
+      "React",
+      "JavaScript",
+      "PostgreSQL",
+      "Prisma",
+      "Vercel"
+    ],
+    "kind": "frontend"
   },
   {
     "id": "coordinador-innovacion",
@@ -24,7 +30,12 @@
       "Administración de infraestructura tecnológica",
       "Capacitación del personal en herramientas digitales"
     ],
-    "technologies": ["Google Workspace", "Moodle", "WordPress"]
+    "technologies": [
+      "Google Workspace",
+      "Moodle",
+      "WordPress"
+    ],
+    "kind": "previous"
   },
   {
     "id": "coordinador-ti",
@@ -37,7 +48,12 @@
       "Capacitación en tecnologías educativas",
       "Optimización de procesos con herramientas de gestión digital"
     ],
-    "technologies": ["WordPress", "Google Workspace", "Moodle"]
+    "technologies": [
+      "WordPress",
+      "Google Workspace",
+      "Moodle"
+    ],
+    "kind": "previous"
   },
   {
     "id": "jefe-desarrollo",
@@ -50,6 +66,12 @@
       "Desarrollo con realidad aumentada en Unity3D",
       "Ciclo completo: análisis, diseño, programación y despliegue"
     ],
-    "technologies": ["Unity3D", "C#", "Android", "Java"]
+    "technologies": [
+      "Unity3D",
+      "C#",
+      "Android",
+      "Java"
+    ],
+    "kind": "previous"
   }
 ]

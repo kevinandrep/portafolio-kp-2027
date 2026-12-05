@@ -1,26 +1,13 @@
-export interface Project {
-  id: string;
-  title: string;
-  subtitle: string;
-  description: string;
-  longDescription: string;
-  technologies: string[];
-  category: string;
-  year: string;
-  role: string;
-  highlights: string[];
-  color: string;
-}
+export type { Project } from "@/pods/projects/projects.model";
 
 export interface Skill {
   name: string;
-  level: number;
 }
 
 export interface SkillCategory {
   id: string;
   name: string;
-  icon: string;
+  description: string;
   skills: Skill[];
 }
 

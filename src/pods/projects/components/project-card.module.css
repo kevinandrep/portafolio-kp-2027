@@ -1,0 +1,25 @@
+.card { min-width: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: clip; }
+.content { padding: 2rem; }
+.meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; color: var(--ink-muted); font-size: .65rem; margin-bottom: 1rem; }
+.content h3 { font-size: 1.55rem; letter-spacing: -.045em; line-height: 1.15; }
+.headline { margin-top: .65rem; color: var(--teal); font-size: .9rem; line-height: 1.6; }
+.description { color: var(--ink-muted); font-size: .85rem; line-height: 1.85; margin-block: .9rem 1.25rem; }
+.featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1.05fr 1fr; align-items: stretch; }
+.featured > figure { display: flex; flex-direction: column; justify-content: center; padding: 3rem 1.5rem 1.25rem; }
+.featured .content { padding: 2.5rem; }
+.featured .content h3 { font-size: 1.9rem; }
+.details { margin-top: 1.5rem; border-block: 1px solid var(--border); padding-block: .8rem; }
+.details summary { cursor: pointer; font-weight: 600; font-size: .8rem; padding-block: .3rem; }
+.details summary:hover { color: var(--accent); }
+.details > div { padding-top: .75rem; }
+.role { font-size: .75rem; font-weight: 600; margin-bottom: .6rem; }
+.details ul { padding-left: 1rem; list-style: disc; color: var(--ink-muted); font-size: .75rem; }
+.details li + li { margin-top: .4rem; }
+.outcome { margin-top: .9rem; font-size: .75rem; color: var(--teal); }
+.links { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 1rem; }
+.links a { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; font-size: .8rem; font-weight: 600; }
+.links a:hover { color: var(--accent); }
+.links svg { width: 16px; height: 16px; }
+.placeholder { font-size: .62rem; color: var(--ink-muted); }
+@media (max-width: 900px) { .featured { grid-template-columns: 1fr; } .featured > figure { padding: 2rem 2rem 1rem; } }
+@media (max-width: 640px) { .content,.featured .content { padding: 1.5rem; } .featured > figure { padding: 1.5rem .75rem .75rem; } }

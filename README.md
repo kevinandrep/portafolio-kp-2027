@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portafolio de Kevin Pizarro
 
-## Getting Started
+Portafolio orientado a oportunidades como desarrollador Frontend Junior, con proyectos reales del sector educativo y un CV imprimible.
 
-First, run the development server:
+## Desarrollo
 
-```bash
+Requiere Node.js compatible con la versión instalada de Next.js. Actualmente usa Next.js 16.3.5, React 19 y TypeScript estricto.
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run lint
+npx tsc --noEmit --incremental false
+npm run build
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+El repositorio conserva lockfiles de npm y pnpm. Los comandos anteriores usan npm; elegir un gestor definitivo antes de actualizar dependencias. No regenerar ambos lockfiles.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Arquitectura
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app`: rutas de Next.js y metadatos. `/` carga el portafolio y `/cv` permite imprimir o guardar el CV como PDF desde el navegador.
+- `src/scenes`: composición de cada página y coordinación de animaciones de la escena de inicio.
+- `src/pods`: hero, proyectos, perfil, habilidades, experiencia, educación y contacto. Cada pod agrupa su vista, CSS Module y componentes específicos.
+- `src/components`: UI compartida, navegación, footer y proveedores.
+- `src/data`: fuente de contenido del perfil, proyectos, experiencia, habilidades y formación.
 
-## Learn More
+Los pods se renderizan en servidor. Los límites cliente se reservan para comportamiento interactivo. La apariencia usa variables globales de tema y CSS Modules para cada componente.
 
-To learn more about Next.js, take a look at the following resources:
+## Animaciones y accesibilidad
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+GSAP ScrollTrigger coordina la profundidad del visual de portada y el gráfico conceptual del proyecto destacado. Lenis se activa únicamente en escritorio con puntero preciso. Ambos respetan movimiento reducido y limpian sus recursos al desmontarse o cambiar las condiciones de pantalla.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+La lectura y los enlaces de navegación funcionan sin JavaScript. Hay enlace para saltar al contenido, foco visible, menú móvil nativo y temas claro/oscuro. El CV tiene estilos de impresión independientes.
 
-## Deploy on Vercel
+## Actualizar contenido
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Editar `src/data/profile.ts` para nombre, contacto, resumen e idiomas. Los proyectos se configuran en `src/data/projects.json`. Sus URLs son ficticias por petición del propietario; reemplazar `githubUrl` y `demoUrl`, y cambiar `linksArePlaceholders` a `false` al publicar enlaces reales. Las vistas de proyectos son representaciones conceptuales, no capturas de producción.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Actualizar los JSON de experiencia, habilidades y educación para mantener el sitio y el CV sincronizados. No se representan porcentajes de dominio de tecnologías.
+
+## Despliegue y SEO
+
+Las fuentes Inter y Space Grotesk se descargan mediante `next/font/google` durante la compilación; el entorno necesita acceso a Google Fonts. Copiar `.env.example` a `.env.local` si se necesita configuración local. Definir `NEXT_PUBLIC_SITE_URL` con el origen público definitivo al desplegar para generar URLs sociales y canonical. No configurar un dominio ficticio como dominio de producción.
+
+La imagen social se genera con `next/og`. El dominio final y los enlaces profesionales reales siguen pendientes de proporcionar. No se han añadido analítica, backend de contacto ni servicios externos.
+
+## Agentes y skills
+
+Las reglas compartidas del usuario están en el `AGENTS.md` global de Codex. Las reglas del repositorio y los tres perfiles de `.codex/agents` delimitan revisión de contenido, implementación y QA. `.codex/skills-lock.json` registra las revisiones de skills instaladas a nivel de usuario; no instala automáticamente sus dependencias.

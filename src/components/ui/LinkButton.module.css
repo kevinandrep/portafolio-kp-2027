@@ -1,0 +1,7 @@
+.button { display: inline-flex; align-items: center; justify-content: center; gap: .75rem; min-height: 48px; padding: .85rem 1.35rem; border: 1px solid transparent; border-radius: 8px; font-size: .9rem; font-weight: 600; transition: background-color .2s, border-color .2s, transform .2s; }
+.button:hover { transform: translateY(-2px); }
+.primary { background: var(--accent); color: var(--on-accent); }
+.primary:hover { background: var(--accent-hover); }
+.secondary { border-color: var(--border); background: var(--surface); color: var(--ink); }
+.secondary:hover { border-color: var(--ink-muted); background: var(--surface-alt); }
+@media (prefers-reduced-motion: reduce) { .button:hover { transform: none; } }

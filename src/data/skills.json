@@ -2,54 +2,117 @@
   "categories": [
     {
       "id": "frontend",
-      "name": "Frontend",
-      "icon": "🎨",
+      "name": "Mi base frontend",
+      "description": "Interfaces, componentes y experiencias adaptables.",
       "skills": [
-        { "name": "React.js", "level": 90 },
-        { "name": "Next.js", "level": 80 },
-        { "name": "TypeScript", "level": 80 },
-        { "name": "JavaScript (ES6+)", "level": 90 },
-        { "name": "HTML5", "level": 95 },
-        { "name": "CSS3", "level": 90 },
-        { "name": "Responsive Design", "level": 90 }
+        {
+          "name": "React"
+        },
+        {
+          "name": "Next.js"
+        },
+        {
+          "name": "JavaScript ES6+"
+        },
+        {
+          "name": "TypeScript"
+        },
+        {
+          "name": "HTML5"
+        },
+        {
+          "name": "CSS3"
+        },
+        {
+          "name": "Tailwind CSS"
+        },
+        {
+          "name": "Figma"
+        },
+        {
+          "name": "Responsive Design"
+        }
       ]
     },
     {
       "id": "backend",
-      "name": "Backend & BD",
-      "icon": "⚙️",
+      "name": "Conectando el producto",
+      "description": "Datos y APIs para aplicaciones completas.",
       "skills": [
-        { "name": "Express.js", "level": 65 },
-        { "name": "Prisma", "level": 60 },
-        { "name": "PostgreSQL", "level": 60 },
-        { "name": "SQL", "level": 65 },
-        { "name": "C# (.NET)", "level": 50 },
-        { "name": "Python", "level": 50 }
+        {
+          "name": "Node.js"
+        },
+        {
+          "name": "API REST"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "MySQL"
+        },
+        {
+          "name": "PostgreSQL"
+        },
+        {
+          "name": "Prisma"
+        },
+        {
+          "name": "Supabase"
+        }
       ]
     },
     {
       "id": "tools",
-      "name": "Herramientas",
-      "icon": "🛠️",
+      "name": "Del desarrollo al despliegue",
+      "description": "Control de versiones, colaboración y entrega.",
       "skills": [
-        { "name": "Git", "level": 85 },
-        { "name": "GitHub", "level": 85 },
-        { "name": "VS Code", "level": 90 },
-        { "name": "Figma", "level": 70 },
-        { "name": "npm / pnpm", "level": 80 },
-        { "name": "WordPress", "level": 70 }
+        {
+          "name": "Git / GitHub"
+        },
+        {
+          "name": "npm / pnpm"
+        },
+        {
+          "name": "Docker"
+        },
+        {
+          "name": "Vercel"
+        },
+        {
+          "name": "VS Code"
+        },
+        {
+          "name": "Asistentes de IA"
+        }
       ]
     },
     {
       "id": "other",
-      "name": "Otros",
-      "icon": "🚀",
+      "name": "Conocimientos complementarios",
+      "description": "Experiencia previa y tecnologías que sigo explorando.",
       "skills": [
-        { "name": "Moodle", "level": 65 },
-        { "name": "Google Workspace", "level": 80 },
-        { "name": "Unity3D", "level": 55 },
-        { "name": "IA Assistants", "level": 80 },
-        { "name": "Android / Java", "level": 45 }
+        {
+          "name": "C# / Unity"
+        },
+        {
+          "name": "Python básico"
+        },
+        {
+          "name": "Android / Java básico"
+        },
+        {
+          "name": "Elixir"
+        },
+        {
+          "name": "WordPress"
+        },
+        {
+          "name": "Moodle"
+        },
+        {
+          "name": "Google Workspace"
+        }
       ]
     }
   ]

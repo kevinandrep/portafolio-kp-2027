@@ -1,0 +1,13 @@
+.section { background: var(--surface-alt); border-top: 1px solid var(--border); }
+.grid { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 6rem; }
+.availability { font-size: .75rem; color: var(--ink-muted); display: flex; align-items: center; gap: .6rem; margin-bottom: 1.5rem; }
+.availability > span { width: 7px; height: 7px; background: var(--teal); border-radius: 50%; }
+.grid h2 { font-size: clamp(2rem, 4.1vw, 3.3rem); line-height: 1.13; letter-spacing: -.055em; }
+.description { max-width: 450px; color: var(--ink-muted); font-size: .9rem; margin-block: 1.5rem 2rem; }
+.details { font-style: normal; }
+.details > a,.details > div { display: grid; grid-template-columns: 1fr auto; border-bottom: 1px solid var(--border); padding-block: 1.1rem; gap: .3rem 1rem; }
+.details span { grid-column: 1; font-size: .65rem; color: var(--ink-muted); }
+.details strong { grid-column: 1; font-size: .95rem; font-weight: 500; overflow-wrap: anywhere; }
+.details svg { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+.details a:hover { color: var(--accent); }
+@media (max-width: 800px) { .grid { grid-template-columns: 1fr; gap: 3rem; } }

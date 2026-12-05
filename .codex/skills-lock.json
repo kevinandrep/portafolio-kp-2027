@@ -1,0 +1,48 @@
+{
+    "schema_version":  1,
+    "installed_at_utc":  "2026-12-05T00:00:23.7251659Z",
+    "installer":  "Codex skill-installer/install-skill-from-github.py",
+    "scope":  "user",
+    "skills":  [
+                   {
+                       "name":  "vercel-react-best-practices",
+                       "repository":  "https://github.com/vercel-labs/agent-skills",
+                       "revision":  "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+                       "source_path":  "skills/react-best-practices",
+                       "installed_path":  "~/.codex/skills/vercel-react-best-practices",
+                       "skill_md_sha256":  "71ed7794962fa6e803ee83030517b5b93a9f70fbfeb431ec4535c5480a8d8355"
+                   },
+                   {
+                       "name":  "web-design-guidelines",
+                       "repository":  "https://github.com/vercel-labs/agent-skills",
+                       "revision":  "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+                       "source_path":  "skills/web-design-guidelines",
+                       "installed_path":  "~/.codex/skills/web-design-guidelines",
+                       "skill_md_sha256":  "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070"
+                   },
+                   {
+                       "name":  "frontend-design",
+                       "repository":  "https://github.com/anthropics/skills",
+                       "revision":  "c82f95bc9d46711013adb11f692bcd915f559ce0",
+                       "source_path":  "skills/frontend-design",
+                       "installed_path":  "~/.codex/skills/frontend-design",
+                       "skill_md_sha256":  "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+                   },
+                   {
+                       "name":  "webapp-testing",
+                       "repository":  "https://github.com/anthropics/skills",
+                       "revision":  "c82f95bc9d46711013adb11f692bcd915f559ce0",
+                       "source_path":  "skills/webapp-testing",
+                       "installed_path":  "~/.codex/skills/webapp-testing",
+                       "skill_md_sha256":  "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2"
+                   },
+                   {
+                       "name":  "caveman",
+                       "repository":  "https://github.com/juliusbrussee/caveman",
+                       "revision":  "41d4d9afb04a62a4ced3285326998b44895493b1",
+                       "source_path":  "skills/caveman",
+                       "installed_path":  "~/.codex/skills/caveman",
+                       "skill_md_sha256":  "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b"
+                   }
+               ]
+}

@@ -1,0 +1,8 @@
+.grid { display: grid; grid-template-columns: .85fr 1fr; gap: 7rem; }
+.signature { font-family: var(--font-space), sans-serif; font-size: 3rem; letter-spacing: -.07em; color: var(--accent); padding-top: 1rem; }
+.signature span { display: block; color: var(--ink-muted); font-family: var(--font-inter), sans-serif; font-size: .75rem; letter-spacing: 0; margin-top: .3rem; }
+.copy { color: var(--ink-muted); font-size: .95rem; }
+.copy p + p { margin-top: 1.25rem; }
+.copy .lead { font-size: 1.2rem; color: var(--ink); line-height: 1.6; }
+.languages { display: flex; gap: 1.5rem; flex-wrap: wrap; font-size: .75rem; color: var(--ink); margin-block: 1.5rem 2rem; }
+@media (max-width: 800px) { .grid { grid-template-columns: 1fr; gap: 2rem; } .signature { display: none; } }

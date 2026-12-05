@@ -1,0 +1,2 @@
+.tags { display: flex; flex-wrap: wrap; gap: .5rem; }
+.tags li { padding: .35rem .65rem; background: var(--surface-alt); border: 1px solid var(--border); border-radius: 5px; font-size: .75rem; line-height: 1.5; color: var(--ink-muted); }

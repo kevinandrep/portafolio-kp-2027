@@ -1,0 +1,7 @@
+import { profile } from "@/data/profile";
+import { SectionTitle } from "@/components/ui/SectionTitle";
+import { LinkButton } from "@/components/ui/LinkButton";
+import styles from "./about.module.css";
+export function AboutPod() {
+  return <section id="about" className="section" aria-labelledby="about-title"><div className={`container ${styles.grid}`}><div><SectionTitle id="about-title" title="Primero entender. Después, construir." /><div className={styles.signature} aria-hidden="true">Kevin.<span>Huancayo, Perú</span></div></div><div className={styles.copy}><p className={styles.lead}>Soy Kevin, desarrollador frontend e ingeniero de Sistemas e Informática.</p><p>Mi experiencia con instituciones educativas me enseñó a escuchar a quienes usan una herramienta. Me interesa convertir procesos complejos en interfaces claras, útiles y fáciles de mantener.</p><p>Mi foco está en React, Next.js y JavaScript/TypeScript. Tengo más de 2 años de experiencia independiente en desarrollo web y 1 año previo en C# y Unity. Hoy sigo creciendo hacia el Fullstack, las APIs y el despliegue con Docker.</p><p>Complemento mi práctica con el Master FrontEnd de Lemoncode, España (2025 – 2026).</p><div className={styles.languages}>{profile.languages.map(language=><span key={language}>{language}</span>)}</div><LinkButton href="/cv" variant="secondary" icon="document">Conocer mi trayectoria completa</LinkButton></div></div></section>;
+}

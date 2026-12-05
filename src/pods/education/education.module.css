@@ -1,0 +1,10 @@
+.grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 6rem; }
+.columnTitle { font-size: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 1.25rem; margin-bottom: .3rem; }
+.study { display: grid; grid-template-columns: 110px 1fr; gap: 1.2rem; padding-block: 1.25rem; border-bottom: 1px solid var(--border); }
+.study > span { color: var(--ink-muted); font-size: .75rem; }
+.study h4,.certificate h4 { font-size: .9rem; line-height: 1.5; font-family: var(--font-inter), sans-serif; }
+.study p,.certificate p { color: var(--ink-muted); font-size: .75rem; margin-top: .3rem; }
+.certificate { padding-block: 1rem; border-bottom: 1px solid var(--border); }
+.certificate p { display: flex; justify-content: space-between; gap: 1rem; }
+@media (max-width: 800px) { .grid { grid-template-columns: 1fr; gap: 3rem; } }
+@media (max-width: 420px) { .study { grid-template-columns: 1fr; gap: .4rem; } }

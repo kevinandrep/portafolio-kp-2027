@@ -1,0 +1,7 @@
+.section { border-top: 1px solid var(--border); }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 4rem; }
+.group { border-top: 2px solid var(--border); padding-top: 1.25rem; }
+.group:first-child { border-color: var(--accent); }
+.group h3 { font-size: 1.1rem; letter-spacing: -.03em; }
+.group p { font-size: .8rem; color: var(--ink-muted); margin: .5rem 0 1.2rem; }
+@media (max-width: 700px) { .grid { grid-template-columns: 1fr; gap: 2rem; } }
