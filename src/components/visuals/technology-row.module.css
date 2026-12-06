@@ -1,0 +1,4 @@
+.row { display: flex; align-items: center; flex-wrap: nowrap; gap: .65rem; margin-top: .65rem; }
+.item { display: inline-flex; flex: 0 0 auto; }
+.row:hover [data-logo-motion], .row:focus-within [data-logo-motion] { animation-play-state: paused; }
+@media (max-width: 767px) { .row { gap: .5rem; margin-top: .6rem; } }

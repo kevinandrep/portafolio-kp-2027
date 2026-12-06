@@ -1,3 +1,12 @@
-.section { background: var(--surface-alt); border-block: 1px solid var(--border); }
-.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-@media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+.section { position: relative; background: var(--bg); padding-top: clamp(5rem, 10vw, 9rem); }
+.heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; margin-bottom: 3rem; }
+.heading h2 { font-size: clamp(2.4rem, 5.2vw, 5rem); font-weight: 400; }
+.heading > div { margin: 0; }
+.count { font-size: .65rem; color: var(--ink-muted); white-space: nowrap; padding-bottom: .5rem; }
+.deck { display: flex; flex-direction: column; gap: 4rem; padding-bottom: 1rem; }
+.panel { position: relative; min-width: 0; transform-origin: 50% 0; }
+.panel:focus-within { z-index: 10 !important; transform: none !important; }
+.deck[data-stacked] { gap: 9rem; padding-bottom: 3rem; }
+.deck[data-stacked] .panel { position: sticky; }
+@media (max-width: 900px) { .heading { display: block; } .count { display: block; margin-top: 1.5rem; } .deck { gap: 2rem; } }
+@media (prefers-reduced-motion: reduce) { .deck[data-stacked] .panel { position: relative; top: auto !important; } }

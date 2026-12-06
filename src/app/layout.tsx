@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: "Kevin Pizarro | Desarrollador Frontend Junior", description },
   robots: { index: true, follow: true },
 };
-export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme: light)", color: "#f4f7fb" }, { media: "(prefers-color-scheme: dark)", color: "#0e1b2b" }] };
+export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme: light)", color: "#f5f2fa" }, { media: "(prefers-color-scheme: dark)", color: "#100d17" }] };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return <html lang="es" data-theme="light" suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}})();` }} /></head><body className={`${inter.variable} ${spaceGrotesk.variable}`}><a href="#main" className="skip-link">Saltar al contenido</a><ThemeProvider>{children}</ThemeProvider></body></html>;
 }

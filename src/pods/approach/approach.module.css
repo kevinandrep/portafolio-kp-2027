@@ -1,0 +1,31 @@
+.section { position: relative; color: #f5f0ff; background: #09080f; }
+.stage { position: relative; padding: 120px 2.5rem 2rem; background: radial-gradient(ellipse at 50% 45%, #3c2a4960, transparent 65%); }
+.canvas { --phase-step: clamp(1rem, 7vw, 7rem); position: relative; isolation: isolate; width: min(1180px, 100%); margin-inline: auto; }
+.phases { position: relative; z-index: 1; display: grid; gap: 2.25rem; }
+.phase {
+  --logo-size: clamp(40px, 4vw, 60px);
+  margin-left: calc(var(--phase-index) * var(--phase-step));
+  text-align: left;
+  font-size: clamp(3rem, 6vw, 6.5rem);
+}
+.phase:nth-child(even) { color: #b79bff; }
+.word { font-size: inherit; font-weight: 400; line-height: 1.05; letter-spacing: -.065em; white-space: nowrap; }
+.controls { position: relative; text-align: center; margin-top: 2rem; }
+.controls p { color: #b5a5cb; font-size: .8rem; }
+.pause { display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; margin-top: .3rem; color: #b5a5cb; font-size: .65rem; cursor: pointer; }
+.pause input { accent-color: #b79bff; width: 15px; height: 15px; }
+.section:has(.pause input:checked) [data-logo-motion] { animation-play-state: paused; }
+.stage[data-enhanced] .phase { --logo-play-state: paused; }
+.stage[data-pinned] { height: 100svh; min-height: 700px; padding: 112px 2.5rem 12px; display: flex; flex-direction: column; }
+.stage[data-pinned] .canvas { min-height: 0; flex: 1; }
+.stage[data-pinned] .phases { height: 100%; grid-template-rows: repeat(4, minmax(0, 1fr)); gap: .5rem; }
+.stage[data-pinned] .phase { --logo-size: clamp(36px, 5svh, 58px); display: flex; flex-direction: column; justify-content: center; font-size: clamp(2.5rem, min(6vw, 8svh), 5.5rem); }
+.stage[data-pinned] .controls { flex-shrink: 0; margin-top: 1rem; }
+@media (max-width: 767px) {
+  .stage { padding: 80px 1.25rem 2rem; }
+  .canvas { --phase-step: clamp(.75rem, 4vw, 1.5rem); }
+  .phases { gap: 2.5rem; }
+  .phase { --logo-size: 36px; font-size: clamp(2rem, 9.5vw, 3.5rem); }
+  .controls p { max-width: 270px; margin-inline: auto; font-size: .75rem; }
+}
+@media (prefers-reduced-motion: reduce) { .pause { display: none; } }

@@ -1,20 +1,39 @@
 "use client";
 import { useRef } from "react";
 import { useGSAP } from "@gsap/react";
-import { gsap } from "@/lib/gsapConfig";
+import { gsap, ScrollTrigger } from "@/lib/gsapConfig";
+import { setupHeroMotion } from "./motion/hero.motion";
+import { setupApproachMotion } from "./motion/approach.motion";
+import { setupProjectDeck } from "./motion/projects.motion";
+import { setupReadingMotion } from "./motion/reading.motion";
 export function HomeMotion({ children }: { children: React.ReactNode }) {
   const scope = useRef<HTMLDivElement>(null);
   useGSAP(() => {
-    if (!scope.current) return;
-    const media = gsap.matchMedia(scope.current);
-    media.add("(prefers-reduced-motion: no-preference)", () => {
-      gsap.from("[data-hero-enter]", { y: 20, opacity: 0, duration: .65, stagger: .09, ease: "power2.out", clearProps: "all" });
-      gsap.fromTo("[data-chart-bar]", { scaleY: .3 }, { scaleY: 1, stagger: .03, ease: "none", scrollTrigger: { id: "project-chart", trigger: "[data-project-screen]", start: "top 85%", end: "center 50%", scrub: .5 } });
+    const root = scope.current;
+    if (!root) return;
+    let active = true;
+    const media = gsap.matchMedia(root);
+    media.add("(min-width: 768px) and (prefers-reduced-motion: no-preference)", () => {
+      setupHeroMotion(root);
+      setupReadingMotion(root);
     });
-    media.add("(min-width: 1024px) and (prefers-reduced-motion: no-preference)", () => {
-      gsap.to("[data-hero-visual]", { yPercent: 10, rotation: 2, ease: "none", scrollTrigger: { id: "hero-depth", trigger: "#hero", start: "top top", end: "bottom top", scrub: .6 } });
+    media.add("(max-width: 767px) and (prefers-reduced-motion: no-preference)", () => {
+      setupReadingMotion(root);
+      gsap.to(root.querySelector("[data-hero-orbit]"), { rotation: 30, ease: "none", scrollTrigger: { trigger: root.querySelector("#hero"), start: "top top", end: "bottom top", scrub: .6 } });
     });
-    return () => media.revert();
+    media.add("(min-width: 1024px) and (min-height: 760px) and (pointer: fine) and (prefers-reduced-motion: no-preference)", () => {
+      const cleanupProjects = setupProjectDeck(root);
+      return () => cleanupProjects();
+    });
+    media.add({
+      desktop: "(min-width: 1024px) and (min-height: 760px) and (pointer: fine)",
+      motion: "(prefers-reduced-motion: no-preference)",
+    }, context => {
+      if (!context.conditions?.motion) return;
+      return setupApproachMotion(root, { pin: Boolean(context.conditions.desktop) });
+    });
+    document.fonts.ready.then(() => { if (active) ScrollTrigger.refresh(); });
+    return () => { active = false; media.revert(); };
   }, { scope });
   return <div ref={scope}>{children}</div>;
 }

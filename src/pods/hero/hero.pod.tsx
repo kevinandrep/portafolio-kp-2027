@@ -1,19 +1,11 @@
 import { profile } from "@/data/profile";
-import { Icon } from "@/components/ui/Icon";
 import { LinkButton } from "@/components/ui/LinkButton";
+import { OrbitalField } from "@/components/visuals/orbital-field";
 import styles from "./hero.module.css";
 export function HeroPod() {
-  return <section id="hero" className={styles.hero} aria-labelledby="hero-title"><div className={`container ${styles.grid}`}>
-    <div className={styles.copy}>
-      <p className={styles.intro} data-hero-enter><span className={styles.dot} />{profile.role}</p>
-      <h1 id="hero-title" data-hero-enter>Kevin Pizarro.<br />Interfaces para<br />el mundo real.</h1>
-      <p className={styles.description} data-hero-enter>Conecto diseño, código y necesidades reales. Desarrollo aplicaciones con React y TypeScript, con experiencia en el sector educativo y una mirada hacia el Fullstack.</p>
-      <div className={styles.ctas} data-hero-enter><LinkButton href="#projects" icon="arrow">Explorar proyectos</LinkButton><LinkButton href="/cv" variant="secondary" icon="document">Ver mi CV</LinkButton></div>
-      <p className={styles.location}><Icon name="location" />{profile.location}<span>Abierto a oportunidades frontend</span></p>
-    </div>
-    <div className={styles.visual} data-hero-visual aria-hidden="true">
-      <div className={styles.canvas}><span className={styles.canvasLabel}>De una necesidad a una interfaz.</span><div className={styles.sheet}><div className={styles.sheetHeader}><span className={styles.sheetMark}>E</span><span>Evaluación docente<small>Una herramienta para decidir mejor</small></span><span className={styles.status}>Conectado</span></div><div className={styles.sheetBody}><div className={styles.side}><span className={styles.sideActive}>Vista general</span><span>Instrumentos</span><span>Evaluaciones</span><span>Resultados</span></div><div className={styles.workspace}><span className={styles.workspaceTitle}>Todo en una sola vista</span><div className={styles.lines}><i /><i /><i /></div><div className={styles.chart}>{[34,56,43,78,62,92,83].map((height,i)=><i key={i} style={{height: `${height}%`}} />)}</div><span className={styles.caption}>Del registro al análisis</span></div></div></div><div className={styles.note}><Icon name="check" /><span>Menos papel.<br /><strong>Más claridad.</strong></span></div><span className={styles.corner}>React / TypeScript / Next.js</span></div>
-      <p className={styles.visualCaption}>Representación conceptual de mi enfoque de trabajo.</p>
-    </div>
-  </div><div className={`container ${styles.bottom}`}><span>Más de 2 años creando soluciones web independientes</span><a href="#projects">Conoce mi trabajo <span aria-hidden="true">↓</span></a></div></section>;
+  return <section id="hero" className={styles.hero} aria-labelledby="hero-title"><div className={styles.stars} aria-hidden="true" /><div className={`container ${styles.content}`}>
+    <div className={styles.heading} data-hero-heading><p className={styles.intro}>{profile.role} · {profile.location}</p><h1 id="hero-title">Kevin Pizarro</h1><p className={styles.tagline}>De una idea a algo que puedes usar.</p></div>
+    <div className={styles.stage} aria-hidden="true"><div className={styles.orbit} data-hero-orbit><OrbitalField /></div><div className={styles.device} data-hero-device><div className={styles.chrome}><span><i /><i /><i /></span><span>kevin.dev / workspace</span><span>↗</span></div><div className={styles.workspace}><div className={styles.workspaceTop}><span className={styles.mark}>kp.</span><span>Construir con intención<small>Frontend / Interfaces / Productos</small></span></div><div className={styles.code}><span>const developer = &#123;</span><span>&nbsp;&nbsp;name: <em>“Kevin Pizarro”</em>,</span><span>&nbsp;&nbsp;focus: <em>“Frontend”</em>,</span><span>&nbsp;&nbsp;stack: [<em>“React”</em>, <em>“TypeScript”</em>],</span><span>&nbsp;&nbsp;purpose: <em>“Resolver problemas reales”</em></span><span>&#125;;</span></div><div className={styles.build}><span className={styles.buildDot} />Ideas que se convierten en interfaces.</div><div className={styles.miniGrid}><div><span>Diseño</span><strong>Claro.</strong></div><div><span>Código</span><strong>Mantenible.</strong></div><div><span>Experiencia</span><strong>Humana.</strong></div></div></div></div><span className={`${styles.chip} ${styles.chipReact}`} data-hero-chip>React</span><span className={`${styles.chip} ${styles.chipTs}`} data-hero-chip>TypeScript</span></div>
+    <div className={styles.bottom}><p>Más de 2 años creando soluciones web para el sector educativo. Frontend como especialidad, Fullstack como siguiente paso.</p><div className={styles.ctas}><LinkButton href="#projects" icon="arrow">Explorar proyectos</LinkButton><LinkButton href="/cv" variant="secondary" icon="document">Mi CV</LinkButton></div></div><a className={styles.scrollHint} href="#approach">Desliza para descubrir <span aria-hidden="true">↓</span></a>
+  </div></section>;
 }
